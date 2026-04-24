@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Politique de confidentialité — POGNOS</title>
+<style>
+  body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;max-width:760px;margin:2rem auto;padding:0 1rem;line-height:1.55;color:#1c1c1e}
+  h1{font-size:1.75rem;border-bottom:1px solid #e5e5ea;padding-bottom:.4rem}
+  h2{font-size:1.15rem;margin-top:2rem}
+  code{background:#f2f2f7;padding:.1rem .3rem;border-radius:4px;font-size:.9em}
+  .updated{color:#6e6e73;font-size:.9rem}
+  a{color:#0a84ff}
+</style>
+</head>
+<body>
+
+<h1>Politique de confidentialité — POGNOS</h1>
+<p class="updated">Dernière mise à jour : 24 avril 2026</p>
+
+<p>
+POGNOS est une application d’aide à la cotation anesthésique, destinée à
+un usage professionnel par des médecins anesthésistes. Cette politique
+décrit, en toute transparence, comment l’application traite les données.
+</p>
+
+<h2>1. Principe fondamental</h2>
+<p>
+<strong>POGNOS fonctionne intégralement sur les appareils de l’utilisateur
+et sur son propre compte iCloud personnel.</strong> Aucune donnée n’est
+transmise à l’éditeur ni à un serveur tiers. Il n’existe aucun serveur
+central opéré par l’éditeur de POGNOS.
+</p>
+
+<h2>2. Données traitées</h2>
+<p>
+L’utilisateur peut saisir ou faire reconnaître (OCR) dans l’application
+des informations relatives aux patients dont il a la charge clinique,
+notamment&nbsp;:
+</p>
+<ul>
+  <li>Identifiants patient (IPP, NDA)</li>
+  <li>Nom, prénom, date de naissance, sexe</li>
+  <li>Chambre, chirurgien, motif ou intervention</li>
+  <li>Cotations anesthésiques associées</li>
+</ul>
+<p>
+Ces données sont saisies et exploitées sous la responsabilité exclusive
+de l’utilisateur professionnel, dans le cadre de son exercice.
+</p>
+
+<h2>3. Stockage et synchronisation iCloud</h2>
+<p>
+Les données sont stockées localement sur l’appareil puis synchronisées
+entre les appareils du même utilisateur via son compte iCloud personnel
+(<em>iCloud Key-Value Store</em>). <strong>Cette synchronisation transite
+uniquement par l’infrastructure iCloud d’Apple, sous le contrôle exclusif
+du compte iCloud de l’utilisateur.</strong>
+</p>
+<p>
+En complément du chiffrement iCloud fourni par Apple, POGNOS applique un
+<strong>chiffrement supplémentaire AES-GCM 256&nbsp;bits côté appareil</strong>
+(via le framework Apple <code>CryptoKit</code>) avant tout envoi vers
+iCloud. La clé de chiffrement est&nbsp;:
+</p>
+<ul>
+  <li>générée localement au premier lancement,</li>
+  <li>conservée dans le Trousseau iOS/iPadOS (Keychain) de l’utilisateur,</li>
+  <li>synchronisée entre les appareils du même utilisateur via iCloud Keychain.</li>
+</ul>
+<p>
+L’éditeur n’a à aucun moment accès à cette clé ni aux données chiffrées.
+</p>
+
+<h2>4. Aucune collecte par l’éditeur</h2>
+<p>
+POGNOS ne collecte, ne conserve et ne transmet à l’éditeur ou à un tiers&nbsp;:
+</p>
+<ul>
+  <li>aucune information personnelle identifiable,</li>
+  <li>aucune donnée de santé,</li>
+  <li>aucune donnée d’utilisation, de diagnostic ou de télémétrie,</li>
+  <li>aucun identifiant publicitaire,</li>
+  <li>aucun cookie, aucun traceur.</li>
+</ul>
+<p>
+Il n’existe aucun système de compte utilisateur chez l’éditeur&nbsp;:
+aucune inscription, aucun identifiant, aucun mot de passe n’est demandé
+par POGNOS.
+</p>
+
+<h2>5. Permissions système</h2>
+<p>POGNOS peut demander l’accès aux éléments suivants&nbsp;:</p>
+<ul>
+  <li><strong>Appareil photo</strong>&nbsp;: pour scanner des étiquettes patient et pré-remplir les cotations par OCR.</li>
+  <li><strong>Photothèque</strong>&nbsp;: pour importer une photo d’étiquette en alternative à l’appareil photo.</li>
+  <li><strong>iCloud</strong>&nbsp;: pour la synchronisation entre appareils du même utilisateur.</li>
+</ul>
+<p>
+Aucun de ces accès ne déclenche de transmission vers l’éditeur. Ils
+peuvent être révoqués à tout moment dans les Réglages système.
+</p>
+
+<h2>6. Partage avec des tiers</h2>
+<p>
+POGNOS n’utilise aucun service tiers d’analytics, de crash reporting,
+de publicité ou de synchronisation cloud autre qu’iCloud. Aucune
+donnée n’est partagée avec des tiers, au-delà du strict fonctionnement
+des frameworks système Apple utilisés localement.
+</p>
+
+<h2>7. Conservation et suppression</h2>
+<p>
+L’utilisateur peut à tout moment&nbsp;:
+</p>
+<ul>
+  <li>supprimer une intervention ou un patient depuis l’application,</li>
+  <li>désinstaller POGNOS, ce qui efface les données locales,</li>
+  <li>supprimer les données iCloud associées depuis <em>Réglages &gt;
+  [son nom] &gt; iCloud &gt; Gérer le stockage du compte</em>.</li>
+</ul>
+
+<h2>8. Responsabilité professionnelle</h2>
+<p>
+POGNOS est un outil d’aide à la cotation. La validation finale des
+cotations et la conformité facturable relèvent de la responsabilité
+de l’utilisateur professionnel.
+</p>
+
+<h2>9. Sécurité et signalement</h2>
+<p>
+Toute vulnérabilité présumée peut être signalée par e-mail à
+l’éditeur à l’adresse indiquée en section&nbsp;11. Un audit de
+sécurité indépendant est prévu avant toute utilisation en production
+avec des données patient réelles.
+</p>
+
+<h2>10. Modifications de cette politique</h2>
+<p>
+Toute modification sera publiée à cette adresse avec une nouvelle date
+de mise à jour. L’utilisation continue de l’application après
+modification vaut acceptation de la nouvelle version.
+</p>
+
+<h2>11. Contact</h2>
+<p>
+Pour toute question relative à cette politique ou à POGNOS&nbsp;:
+</p>
+<p><strong><a href="mailto:jeanromain.vit@me.com">jeanromain.vit@me.com</a></strong></p>
+
+</body>
+</html>
