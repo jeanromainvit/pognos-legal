@@ -72,6 +72,30 @@ iCloud. La clé de chiffrement est&nbsp;:
 L’éditeur n’a à aucun moment accès à cette clé ni aux données chiffrées.
 </p>
 
+<h3>Persistance de session (Keep-Alive)</h3>
+<p>
+Pour assurer la continuité des flux de travail cliniques multi-onglets
+(lors du passage entre EMED, WEB100T, Hoopcare et autres applications),
+POGNOS maintient les sessions actives même lorsque l’onglet Safari est
+en arrière-plan. Ce comportement de keep-alive&nbsp;:
+</p>
+<ul>
+  <li>Envoie des signaux HTTP de lecture seule (HEAD/GET) toutes les 10&nbsp;minutes</li>
+  <li>Fonctionne en continu, y compris lorsque l’utilisateur bascule entre applications ou onglets navigateur</li>
+  <li>Ne capture aucune donnée utilisateur, ne modifie rien, et ne constitue pas une collecte</li>
+  <li>Est transparent&nbsp;: documenté dans cette politique et contrôlable via un toggle utilisateur (<em>Paramètres &gt; Sync et Chiffrement</em>)</li>
+</ul>
+<p>
+L’utilisateur peut désactiver le keep-alive à tout moment via le toggle
+en Paramètres. La désactivation prend effet immédiatement.
+</p>
+<p><strong>Recommandations de sécurité</strong>&nbsp;:</p>
+<ul>
+  <li>Activer le code d’accès ou Face&nbsp;ID (<em>Réglages &gt; Face&nbsp;ID et Code</em>)</li>
+  <li>Configurer le verrouillage automatique sur 5–10&nbsp;minutes (<em>Réglages &gt; Affichage &gt; Verrouillage automatique</em>)</li>
+  <li>Envisager l’activation d’iCloud Protection des données avancée pour un renforcement additionnel (optionnel)</li>
+</ul>
+
 <h2>4. Aucune collecte par l’éditeur</h2>
 <p>
 POGNOS ne collecte, ne conserve et ne transmet à l’éditeur ou à un tiers&nbsp;:
@@ -118,6 +142,12 @@ L’utilisateur peut à tout moment&nbsp;:
   <li>désinstaller POGNOS, ce qui efface les données locales,</li>
   <li>supprimer les données iCloud associées depuis <em>Réglages &gt;
   [son nom] &gt; iCloud &gt; Gérer le stockage du compte</em>.</li>
+</ul>
+<p>En cas de suppression définitive souhaitée, l’utilisateur peut également&nbsp;:</p>
+<ul>
+  <li>Désactiver le keep-alive (<em>Paramètres &gt; Sync et Chiffrement</em>)</li>
+  <li>Utiliser la fonction «&nbsp;Effacer toutes mes données POGNOS&nbsp;» (<em>Paramètres &gt; Sync et Chiffrement &gt; bouton Effacer</em>) pour purger l’intégralité des données sur tous les appareils du même compte Apple&nbsp;ID</li>
+  <li>Réinitialiser la clé E2E (<em>Paramètres &gt; Sync et Chiffrement &gt; Renouveler la clé</em>)</li>
 </ul>
 
 <h2>8. Responsabilité professionnelle</h2>
